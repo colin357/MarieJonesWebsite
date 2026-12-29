@@ -26,7 +26,11 @@ export default function About() {
                 Based in Watertown, Wisconsin, Marie Jones has spent more than
                 20 years helping Wisconsin families navigate the home loan
                 process — from first-time buyers to experienced homeowners
-                looking to refinance or tap equity.
+                looking to refinance or tap equity. First-time buyer?{" "}
+                <a href="/wheda-first-time-buyers" className="font-semibold text-brand-600 underline">
+                  See how WHEDA loans and down payment help work
+                </a>
+                .
               </p>
               <p>
                 Whether you&apos;re purchasing your first home, building from
